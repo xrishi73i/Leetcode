@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0047-permutations-ii](https://github.com/xrishi73i/Leetcode/tree/master/0047-permutations-ii) |
 | [0048-rotate-image](https://github.com/xrishi73i/Leetcode/tree/master/0048-rotate-image) |
 | [0051-n-queens](https://github.com/xrishi73i/Leetcode/tree/master/0051-n-queens) |
+| [0055-jump-game](https://github.com/xrishi73i/Leetcode/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/xrishi73i/Leetcode/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/xrishi73i/Leetcode/tree/master/0057-insert-interval) |
 | [0078-subsets](https://github.com/xrishi73i/Leetcode/tree/master/0078-subsets) |
@@ -206,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/xrishi73i/Leetcode/tree/master/0022-generate-parentheses) |
+| [0055-jump-game](https://github.com/xrishi73i/Leetcode/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/xrishi73i/Leetcode/tree/master/0062-unique-paths) |
 | [0085-maximal-rectangle](https://github.com/xrishi73i/Leetcode/tree/master/0085-maximal-rectangle) |
 | [0392-is-subsequence](https://github.com/xrishi73i/Leetcode/tree/master/0392-is-subsequence) |
@@ -252,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/xrishi73i/Leetcode/tree/master/0011-container-with-most-water) |
+| [0055-jump-game](https://github.com/xrishi73i/Leetcode/tree/master/0055-jump-game) |
 | [0410-split-array-largest-sum](https://github.com/xrishi73i/Leetcode/tree/master/0410-split-array-largest-sum) |
 | [0435-non-overlapping-intervals](https://github.com/xrishi73i/Leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/xrishi73i/Leetcode/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
