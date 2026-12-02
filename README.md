@@ -114,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1004-max-consecutive-ones-iii](https://github.com/xrishi73i/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/xrishi73i/Leetcode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1024-video-stitching](https://github.com/xrishi73i/Leetcode/tree/master/1024-video-stitching) |
+| [1046-last-stone-weight](https://github.com/xrishi73i/Leetcode/tree/master/1046-last-stone-weight) |
 | [1094-car-pooling](https://github.com/xrishi73i/Leetcode/tree/master/1094-car-pooling) |
 | [1109-corporate-flight-bookings](https://github.com/xrishi73i/Leetcode/tree/master/1109-corporate-flight-bookings) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/xrishi73i/Leetcode/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
@@ -528,6 +529,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/xrishi73i/Leetcode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0658-find-k-closest-elements](https://github.com/xrishi73i/Leetcode/tree/master/0658-find-k-closest-elements) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/xrishi73i/Leetcode/tree/master/0703-kth-largest-element-in-a-stream) |
+| [1046-last-stone-weight](https://github.com/xrishi73i/Leetcode/tree/master/1046-last-stone-weight) |
 | [1094-car-pooling](https://github.com/xrishi73i/Leetcode/tree/master/1094-car-pooling) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/xrishi73i/Leetcode/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/xrishi73i/Leetcode/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
