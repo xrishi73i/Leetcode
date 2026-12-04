@@ -1,6 +1,6 @@
 class Solution {
 public:
-    int dp[101][101];
+    vector<vector<int>>dp;
 
     int solve(int i, int j, int m, int n) {
 
@@ -19,8 +19,8 @@ public:
     }
 
     int uniquePaths(int m, int n) {
-
-        memset(dp, -1, sizeof(dp));
+        dp.assign(m,vector<int>(n,-1));
+        // memset(dp, -1, sizeof(dp));
 
         return solve(0, 0, m, n);
     }
