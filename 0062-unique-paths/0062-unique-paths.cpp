@@ -13,9 +13,11 @@ public:
         if (dp[i][j] != -1)
             return dp[i][j];
 
-        return dp[i][j] =
-            solve(i + 1, j, m, n) +
-            solve(i, j + 1, m, n);
+        int down = solve(i + 1, j, m, n);
+        int right = solve(i, j + 1, m, n);
+
+        return dp[i][j] = down + right;
+           
     }
 
     int uniquePaths(int m, int n) {
