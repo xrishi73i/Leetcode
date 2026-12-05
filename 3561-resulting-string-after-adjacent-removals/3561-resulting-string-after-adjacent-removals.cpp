@@ -1,28 +1,21 @@
 class Solution {
 public:
     string resultingString(string s) {
-        stack<char >st;
-        for(auto &it :s){
-            if(st.empty()){
-                st.push(it);
-            }else{
-                int num = (it - 'a' + 1) - (st.top() - 'a' + 1 );
-                if(abs(num) == 1 or abs(num) == 25){
-                    st.pop();
-                }else{
-                    st.push(it);
-                }
+        string ans = "";
+
+        for(char ch : s) {
+
+            if(!ans.empty() &&
+               (abs(ch - ans.back()) == 1 ||
+                abs(ch - ans.back()) == 25)) {
+
+                ans.pop_back();
+
+            } else {
+                ans.push_back(ch);
             }
         }
-    string ans = "";
-    while(!st.empty()){
-        ans += st.top() ;
-        st.pop();
 
-    }
-    reverse(ans.begin(),ans.end());
-    return ans;
-
-
+        return ans;
     }
 };
