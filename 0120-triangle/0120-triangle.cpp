@@ -2,7 +2,7 @@ class Solution {
 public:
     vector<vector<int>>dp;
     int solve(int i , int j , int n ,vector<vector<int>>& grid){
-        if(i >= n or j < 0){
+        if(i >= n or j < 0 or  j >= grid[i].size() ){
             return INT_MAX;
         }
 
