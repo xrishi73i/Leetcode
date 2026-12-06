@@ -12,6 +12,8 @@ public:
 
         preorder(root->left);
         preorder(root->right);
+
+        
     }
 
     void flatten(TreeNode* root) {
