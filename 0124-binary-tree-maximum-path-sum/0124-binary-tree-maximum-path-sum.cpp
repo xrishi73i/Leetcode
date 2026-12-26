@@ -10,7 +10,7 @@ public:
 
         ans = max(ans, root->val + l + r);
 
-        return root->val + max(l, r);
+        return root->val + max(l, r); //what u are returnign to parent.
     }
 
     int maxPathSum(TreeNode* root) {
