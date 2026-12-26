@@ -12,7 +12,7 @@ public:
             while(count>k){
                 if(nums[l]==0){
                     count--;
-                    nums[l]--;
+                   
                 }
                 l++;
 
