@@ -1,24 +1,42 @@
-
+/**
+ * Definition for a binary tree node.
+ * struct TreeNode {
+ *     int val;
+ *     TreeNode *left;
+ *     TreeNode *right;
+ *     TreeNode() : val(0), left(nullptr), right(nullptr) {}
+ *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}
+ *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}
+ * };
+ */
 class Solution {
 public:
-    int check(TreeNode* root){
-        if(root == NULL){
+
+    int height(TreeNode* root){
+              if(root ==NULL){
             return 0;
         }
-        int left = check(root->left);
-        if(left == -1){
-            return -1; // if child gives this -1; then return whole -1;
-        }
-        int right = check(root->right);
-        if(right == -1){
+        int l = height(root->left);
+        int r = height(root->right);
+        
+        if(l == -1 or r== -1 ){
             return -1;
         }
-        if(abs(left - right)>1){ //rigth -left <= 1 for valid
+        if(abs(l-r) >1){
             return -1;
         }
-        return 1 + max(left,right); //returns the , height to the parents .
+
+
+        return 1 + max(l,r);
     }
     bool isBalanced(TreeNode* root) {
-        return check(root) != -1;
+        int n = height(root);
+        if(n== -1){
+            return false;
+        }
+        return true;
+
+
+
     }
 };
