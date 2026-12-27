@@ -1,30 +1,15 @@
-    int check1(vector<int>& nums, int k) {
-        
-        int count =0;
-        int l = 0;
-        int ans =0;
-        for(int r=0;r<nums.size();r++){
-            if(1&nums[r]){
-                count++;
-            }
-            while(count>k){
-                if(1&nums[l]){
-                    count--;
-                }
-                l++;
-
-            }
-            ans+=r-l+1;
-            
-
-
-        }
-        return ans;  
-    }
 class Solution {
 public:
     int numberOfSubarrays(vector<int>& nums, int k) {
-        return check1(nums,k) - check1(nums,k-1);
-
+      int cnt =0,ans =0;
+      
+      unordered_map<int,int>mp;
+      mp[0] = 1;
+      for(int i=0;i<nums.size();i++){
+        cnt += (nums[i]&1 != 0 ? 1 : 0 );
+        ans += mp[cnt-k];
+        mp[cnt]++;
+      }  
+      return ans;
     }
 };
