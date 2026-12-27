@@ -152,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/xrishi73i/Leetcode/tree/master/2226-maximum-candies-allocated-to-k-children) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/xrishi73i/Leetcode/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/xrishi73i/Leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
+| [3101-count-alternating-subarrays](https://github.com/xrishi73i/Leetcode/tree/master/3101-count-alternating-subarrays) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/xrishi73i/Leetcode/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 | [3731-find-missing-elements](https://github.com/xrishi73i/Leetcode/tree/master/3731-find-missing-elements) |
 ## Binary Search
@@ -236,6 +237,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/xrishi73i/Leetcode/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/xrishi73i/Leetcode/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/xrishi73i/Leetcode/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
+| [3101-count-alternating-subarrays](https://github.com/xrishi73i/Leetcode/tree/master/3101-count-alternating-subarrays) |
 ## Matrix
 |  |
 | ------- |
