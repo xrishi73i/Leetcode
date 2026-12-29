@@ -1,23 +1,20 @@
 class Solution {
 public:
-    int numRescueBoats(vector<int>& people, int limit) {
-        sort(people.begin(),people.end());
-        int i = 0;
-        int j = people.size()-1;
-        int cnt =0;
-        while(i<=j){
-            if(people[j] + people[i] <= limit){
+    int numRescueBoats(vector<int>& p, int limit) {
+        sort(p.begin(),p.end());
+        int l = 0;
+        int r = p.size() -1;
+        int cnt = 0;
+        while(l<=r){
+            if(p[l] + p[r] >limit){
+                r--;
                 cnt++;
-                i++;
-                j--;
-            }
-            //j lone case 
-            else if(people[j] <= limit){
+                
+            }else{
                 cnt++;
-                j--;
+                l++;
+                r--;
             }
-            
-
         }
         return cnt;
     }
