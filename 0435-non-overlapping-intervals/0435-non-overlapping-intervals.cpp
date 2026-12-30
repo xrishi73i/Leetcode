@@ -7,7 +7,8 @@ public:
         int cnt =0;
         for( int i = 1;i<intervals.size();i++){
             if(intervals[i][0] < r){
-                
+                //check only the overlapping which one is 
+                //then the whole problem is solved 
                 cnt++;
                 r = min(r, intervals[i][1]);
             }
