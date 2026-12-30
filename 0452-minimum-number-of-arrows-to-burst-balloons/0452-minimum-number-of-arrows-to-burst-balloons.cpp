@@ -3,25 +3,24 @@ public:
     int findMinArrowShots(vector<vector<int>>& intervals) {
         sort(intervals.begin(), intervals.end());
 
-int l = intervals[0][0];
-int r = intervals[0][1];
+        int l = intervals[0][0];
+        int r = intervals[0][1];
 
-int cnt = 1;
+        int cnt = 1;
 
-for(int i = 1; i < intervals.size(); i++){
+        for (int i = 1; i < intervals.size(); i++) {
 
-    if(intervals[i][0] <= r){
+            if (intervals[i][0] <= r) {
 
-        r = min(r, intervals[i][1]);
+                r = min(r, intervals[i][1]);
 
-    }
-    else{
+            } else {
 
-        cnt++;
-        r = intervals[i][1];
-    }
-}
+                cnt++;
+                r = intervals[i][1];
+            }
+        }
 
-return cnt;
+        return cnt;
     }
 };
