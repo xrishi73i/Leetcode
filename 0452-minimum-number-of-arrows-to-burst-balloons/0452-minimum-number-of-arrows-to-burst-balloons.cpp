@@ -9,12 +9,12 @@ public:
             if(intervals[i][0] <= r){
                 
                 
-                r = min(r, intervals[i][1]);
+                r = min(r, intervals[i][1]);  //common interaction  , only for 1 arrow count;;
                 
             }
             else{
             cnt++;
-               r = intervals[i][1];
+               r = intervals[i][1]; //move 
             }
         }
         return cnt;
