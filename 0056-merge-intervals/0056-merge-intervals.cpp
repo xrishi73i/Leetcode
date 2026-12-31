@@ -5,7 +5,7 @@ public:
         sort(intervals.begin(), intervals.end());
         int l = intervals[0][0];
         int r = intervals[0][1];
-
+//can be solved by the sweep line concept ;
         for(int i =1;i<intervals.size();i++){
             //comparing 
             if(intervals[i][0] <= r){
